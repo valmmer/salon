@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Meta responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Andy y Viejo — Barbería y Salón de Belleza</title>
+
+    <!-- SEO básico -->
+    <meta
+      name="description"
+      content="Andy y Viejo: Barbería y Salón de Belleza. Cortes, color, tratamientos y servicios de barbería con atención profesional para damas y caballeros."
+    />
+    <meta name="theme-color" content="#111111" />
+    <link rel="canonical" href="https://tudominio.com/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Andy y Viejo" />
+    <meta property="og:url" content="https://tudominio.com/" />
+    <meta
+      property="og:title"
+      content="Andy y Viejo — Barbería y Salón de Belleza"
+    />
+    <meta
+      property="og:description"
+      content="Cortes, color y barbería con técnica profesional en un ambiente premium. Servicios para damas y caballeros."
+    />
+    <meta
+      property="og:image"
+      content="https://tudominio.com/img/og-cover.jpg?v=1"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:alt" content="Portada Andy y Viejo" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://tudominio.com/" />
+    <meta
+      name="twitter:title"
+      content="Andy y Viejo — Barbería y Salón de Belleza"
+    />
+    <meta
+      name="twitter:description"
+      content="Cortes, color y barbería con técnica profesional en un ambiente premium."
+    />
+    <meta
+      name="twitter:image"
+      content="https://tudominio.com/img/og-cover.jpg?v=1"
+    />
+
+    <!-- Ícones -->
+    <link rel="icon" href="/img/favicon.ico" sizes="any" />
+    <link rel="icon" href="/img/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+
+    <!-- CSS de terceiros (local) -->
+    <link rel="stylesheet" href="./bootstrap-css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./bootstrap-icons/bootstrap-icons.css" />
+
+    <!-- Teus estilos -->
+    <link rel="stylesheet" href="./css/index.css" />
+
+    <!-- Evitar flash de tema: padrão escuro; aplica na raiz (html) antes de renderizar -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var isDark = saved ? saved === 'dark' : true; // padrão: dark
+          var root = document.documentElement;
+          root.classList.toggle('theme-dark', isDark);
+          root.setAttribute('data-theme', isDark ? 'dark' : 'light');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav
+      class="navbar navbar-dark navbar-expand-lg bg-stone border-bottom border-gold sticky-top shadow-sm"
+      id="home"
+    >
+      <div class="container-xl">
+        <a
+          class="navbar-brand d-flex align-items-center gap-2"
+          href="#"
+          aria-label="Inicio"
+        >
+          <img
+            src="img/logo.jpeg"
+            alt="Logo Andy y Viejo"
+            height="40"
+            class="rounded-circle"
+          />
+          <span class="fw-semibold">Andy y Viejo</span>
+          <small class="text-gold d-none d-md-inline"
+            >Barbería y Salón de Belleza</small
+          >
+        </a>
+
+        <!-- Botón móvil -->
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMain"
+          aria-controls="navMain"
+          aria-expanded="false"
+          aria-label="Abrir menú"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMain">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item">
+              <a id="goTop" class="nav-link" href="#" aria-current="page"
+                >Inicio</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">Sobre nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Servicios</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#galeria">Galería</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contacto">Contacto</a>
+            </li>
+
+            <!-- Redes sociales navbar -->
+            <li class="nav-item d-flex gap-2 ms-lg-2">
+              <a
+                class="nav-link p-0"
+                href="https://www.facebook.com/people/Viejo-Barber-y-Andy-Sal%C3%B3n-de-Belleza/100063574359265/?mibextid=ZbWKwL"
+                target="_blank"
+                rel="noopener"
+                aria-label="Facebook"
+              >
+                <i class="bi bi-facebook fs-5"></i>
+              </a>
+              <a
+                class="nav-link p-0"
+                href="https://instagram.com/viejoyandy13"
+                target="_blank"
+                rel="noopener"
+                aria-label="Instagram"
+              >
+                <i class="bi bi-instagram fs-5"></i>
+              </a>
+              <a
+                class="nav-link p-0"
+                href="https://www.tiktok.com/@viejoyandyunisex?_t=ZS-8ysV3Xsu2cL&_r=1"
+                target="_blank"
+                rel="noopener"
+                aria-label="TikTok"
+              >
+                <i class="bi bi-tiktok fs-5"></i>
+              </a>
+            </li>
+
+            <!-- CTA WhatsApp -->
+            <li class="nav-item">
+              <a
+                class="btn btn-gold ms-lg-2"
+                href="https://wa.me/595983386475?text=Hola%2C%20quisiera%20agendar%20un%20turno"
+                target="_blank"
+                rel="noopener"
+              >
+                <i class="bi bi-whatsapp me-1"></i> Reservar
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero-pro py-5">
+      <div class="container-xl">
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-8">
+            <div class="glass-card text-center px-5 py-6 reveal">
+              <img
+                src="img/logo.jpeg"
+                alt="Logo Andy y Viejo"
+                class="mb-4 logo-hero"
+              />
+              <h1 class="fw-bold mb-2">Andy y Viejo</h1>
+              <p class="lead mb-4 text-muted">
+                Barbería y Salón de Belleza — cortes y color de autor,
+                tratamientos capilares, alisados y rulos; peinados; diseño de
+                cejas y pestañas; depilación con hilo, navaja o cera. Atención
+                personalizada para damas y caballeros.
+              </p>
+              <div class="d-flex gap-2 justify-content-center">
+                <a href="#services" class="btn btn-gold btn-lg"
+                  >Ver servicios</a
+                >
+                <a href="#contacto" class="btn btn-outline-light btn-lg"
+                  >Agendar</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- SOBRE NOSOTROS -->
+    <section id="about" class="py-5 bg-stone border-top border-gold">
+      <div class="container-xl">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <h2 class="h3 section-title mb-3">Sobre Nosotros</h2>
+            <p class="mb-0 text-muted">
+              En 2020, cuando el mundo se detuvo, nosotros decidimos soñar más
+              fuerte. Sin paredes, sin lujos… solo una carpa, cuatro manos y un
+              mismo latido. Ella, con la magia de transformar cabellos; yo, con
+              la pasión por la barbería. De aquel inicio humilde nació un lugar
+              donde cada corte, cada peinado y cada detalle llevan respeto,
+              dedicación y cariño. Hoy Andy y Viejo no es solo un salón o una
+              barbería: es un espacio para sentirte bien, para regalarte un
+              momento especial y salir con una sonrisa que contagia.
+            </p>
+            <p></p>
+            <p class="frase-final">
+              <strong
+                >Te esperamos para que formes parte de esta historia</strong
+              >.
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <div
+              class="ratio rounded overflow-hidden shadow reveal ratio-about"
+            >
+              <img
+                src="./img/interior.jpeg"
+                alt="Interior del salón Andy y Viejo"
+                class="w-100 h-100 object-fit-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS (Tabs) -->
+    <section id="services" class="py-5">
+      <div class="container-xl">
+        <h2 class="h3 text-center section-title mb-2">Servicios</h2>
+        <p class="text-center text-muted mb-4">
+          Elegí tu categoría y encontrá el servicio ideal.
+        </p>
+
+        <ul
+          class="nav nav-pills justify-content-center gap-2 services-pills"
+          id="servicesTabs"
+          role="tablist"
+        >
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link active"
+              id="women-tab"
+              data-bs-toggle="pill"
+              data-bs-target="#forWomen"
+              type="button"
+              role="tab"
+              aria-controls="forWomen"
+              aria-selected="true"
+            >
+              <i class="bi bi-person-hearts me-1"></i> Damas
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link"
+              id="men-tab"
+              data-bs-toggle="pill"
+              data-bs-target="#forMen"
+              type="button"
+              role="tab"
+              aria-controls="forMen"
+              aria-selected="false"
+            >
+              <i class="bi bi-person me-1"></i> Caballeros
+            </button>
+          </li>
+        </ul>
+
+        <!-- IMPORTANTe: as duas abas ficam DENTRO de #servicesTabsContent -->
+        <div class="tab-content mt-4" id="servicesTabsContent">
+          <!-- Damas -->
+          <div
+            class="tab-pane fade show active"
+            id="forWomen"
+            role="tabpanel"
+            aria-labelledby="women-tab"
+            tabindex="0"
+          >
+            <div class="row g-4">
+              <div class="col-12 col-sm-6 col-lg-4">
+                <article
+                  class="card-service reveal service-photo"
+                  role="button"
+                  tabindex="0"
+                  data-img="./img/damas/AlisadoOrganico.jpeg"
+                  aria-label="Ver foto de Alisado Orgánico (Damas)"
+                >
+                  <i class="bi bi-scissors"></i>
+                  <h3>Alisado Orgánico</h3>
+                  <p>
+                    Tratamiento natural sin formol para un acabado liso y
+                    saludable.
+                  </p>
+                  <span class="click-hint">👆 Click para ver foto</span>
+                </article>
+              </div>
+
+              <div class="col-12 col-sm-6 col-lg-4">
+                <article
+                  class="card-service reveal service-photo"
+                  role="button"
+                  tabindex="0"
+                  data-img="./img/damas/cortesF.jpeg"
+                  aria-label="Ver foto Corte (Damas)"
+                >
+                  <i class="bi bi-scissors"></i>
+                  <h3>Cortes</h3>
+                  <p>
+                    Ideal para quienes buscan un estilo elegante y simétrico.
+                  </p>
+                  <span class="click-hint">👆 Click para ver foto</span>
+                </article>
+              </div>
+
+              <div class="col-12 col-sm-6 col-lg-4">
+                <article
+                  class="card-service reveal service-photo"
+                  role="button"
+                  tabindex="0"
+                  data-img="./img/damas/color.jpeg"
+                  aria-label="Ver foto de Tratamientos (Damas)"
+                >
+                  <i class="bi bi-droplet-half"></i>
+                  <h3>Color</h3>
+                  <p>
+                    Expresa tu estilo con colores que hablan por ti. Cada
+                    aplicación está acompañada de un tratamiento.
+                  </p>
+                  <span class="click-hint">👆 Click para ver foto</span>
+                </article>
+              </div>
+
+              <div class="col-12 col-sm-6 col-lg-4">
+                <article
+                  class="card-service reveal service-photo"
+                  role="button"
+                  tabindex="0"
+                  data-img="./img/damas/Alisadokeratina.jpeg"
+                  aria-label="Ver foto de Alisados (Damas)"
+                >
+                  <i class="bi bi-wind"></i>
+                  <h3>Alisados</h3>
+                  <p>Keratina, orgánicos y anti-frizz.</p>
+                  <span class="click-hint">👆 Click para ver foto</span>
+                </article>
+              </div>
+
+              <div class="col-12 col-sm-6 col-lg-4">
+                <article
+                  class="card-service reveal service-photo"
+                  role="button"
+                  tabindex="0"
+                  data-img="./img/damas/rizos.jpeg"
+                  aria-label="Ver foto de Rizos (Damas)"
+                >
+                  <i class="bi bi-repeat"></i>
+                  <h3>Rizos</h3>
+                  <p>Moldeado y definición saludable.</p>
+                  <span class="click-hint">👆 Click para ver foto</span>
+                </article>
+              </div>
+
+              <div class="col-12 col-sm-6 col-lg-4">
+                <article
+                  class="card-service reveal service-photo"
+                  role="button"
+                  tabindex="0"
+                  data-img="./img/damas/cejaspestana.jpeg"
+                  aria-label="Ver foto de Cejas & Pestañas (Damas)"
+                >
+                  <i class="bi bi-eye-fill"></i>
+                  <h3>Cejas & Pestañas</h3>
+                  <p>Diseño, laminado, lifting y tintura.</p>
+                  <span class="click-hint">👆 Click para ver foto</span>
+                </article>
+              </div>
+
+              <div class="col-12 col-sm-6 col-lg-6">
+                <article
+                  class="card-service reveal service-photo"
+                  role="button"
+                  tabindex="0"
+                  data-img="./img/damas/depilacion.jpeg"
+                  aria-label="Ver foto de Depilación (Damas)"
+                >
+                  <i class="bi bi-razor"></i>
+                  <h3>Depilación</h3>
+                  <p>Hilo, navaja o cera — elegí tu técnica.</p>
+                  <span class="click-hint">👆 Click para ver foto</span>
+                </article>
+              </div>
+
+              <div class="col-12 col-sm-6 col-lg-6">
+                <article
+                  class="card-service reveal service-photo"
+                  role="button"
+                  tabindex="0"
+                  data-img="./img/damas/peinados.jpeg"
+                  aria-label="Ver foto de Peinados (Damas)"
+                >
+                  <i class="bi bi-brush"></i>
+                  <h3>Peinados</h3>
+                  <p>Sociales, ejecutivos y de noche.</p>
+                  <span class="click-hint">👆 Click para ver foto</span>
+                </article>
+              </div>
+            </div>
+
+            <!-- margem menor para evitar “buraco” -->
+            <div class="text-center mt-3">
+              <a
+                class="btn btn-gold btn-lg"
+                href="https://wa.me/595971918863?text=Hola%2C%20quiero%20reservar%20un%20servicio%20para%20Damas%20en%20Andy%20y%20Viejo"
+                target="_blank"
+                rel="noopener"
+                >Reservar — Damas</a
+              >
+            </div>
+          </div>
+
+          <!-- Caballeros -->
+          <div
+            class="tab-pane fade"
+            id="forMen"
+            role="tabpanel"
+            aria-labelledby="men-tab"
+            tabindex="0"
+          >
+            <div class="row g-4">
+              <div class="col-12 col-sm-6 col-lg-4">
+                <article
+                  class="card-service reveal service-photo"
+                  role="button"
+                  tabindex="0"
+                  data-img="./img/hombres/corteclassico.jpeg"
+                  aria-label="Ver foto de Corte (Caballeros)"
+                >
+                  <i class="bi bi-scissors"></i>
+                  <h3>Corte</h3>
+                  <p>Clásico o de autor con asesoramiento de imagen.</p>
+                  <span class="click-hint">👆 Click para ver foto</span>
+                </article>
+              </div>
+
+              <div class="col-12 col-sm-6 col-lg-4">
+                <article
+                  class="card-service reveal service-photo"
+                  role="button"
+                  tabindex="0"
+                  data-img="./img/hombres/cortebarba.jpeg"
+                  aria-label="Ver foto de Corte + Barba (Caballeros)"
+                >
+                  <i class="bi bi-beard"></i>
+                  <h3>Corte + Barba</h3>
+                  <p>Diseño completo con terminación a navaja.</p>
+                  <span class="click-hint">👆 Click para ver foto</span>
+                </article>
+              </div>
+
+              <div class="col-12 col-sm-6 col-lg-4">
+                <article
+                  class="card-service reveal service-photo"
+                  role="button"
+                  tabindex="0"
+                  data-img="./img/hombres/barba.jpeg"
+                  aria-label="Ver foto de Barba (Caballeros)"
+                >
+                  <i class="bi bi-razor"></i>
+                  <h3>Barba</h3>
+                  <p>Perfilado, alineado y cuidado de la piel.</p>
+                  <span class="click-hint">👆 Click para ver foto</span>
+                </article>
+              </div>
+
+              <div class="col-12 col-sm-6 col-lg-4">
+                <article
+                  class="card-service reveal service-photo"
+                  role="button"
+                  tabindex="0"
+                  data-img="./img/hombres/afeitadoclassico.jpeg"
+                  aria-label="Ver foto de Afeitado Clásico (Caballeros)"
+                >
+                  <i class="bi bi-snow"></i>
+                  <h3>Afeitado Clásico</h3>
+                  <p>Toalla caliente y técnica tradicional.</p>
+                  <span class="click-hint">👆 Click para ver foto</span>
+                </article>
+              </div>
+
+              <div class="col-12 col-sm-6 col-lg-4">
+                <article
+                  class="card-service reveal service-photo"
+                  role="button"
+                  tabindex="0"
+                  data-img="./img/hombres/colorH.jpeg"
+                  aria-label="Ver foto de Color (Caballeros)"
+                >
+                  <i class="bi bi-palette"></i>
+                  <h3>Color</h3>
+                  <p>Color global, coberturas y matizados.</p>
+                  <span class="click-hint">👆 Click para ver foto</span>
+                </article>
+              </div>
+
+              <div class="col-12 col-sm-6 col-lg-4">
+                <article
+                  class="card-service reveal service-photo"
+                  role="button"
+                  tabindex="0"
+                  data-img="./img/hombres/cejasH.jpeg"
+                  aria-label="Ver foto de Cejas (Caballeros)"
+                >
+                  <i class="bi bi-eye"></i>
+                  <h3>Cejas</h3>
+                  <p>Perfilado sutil para una mirada prolija.</p>
+                  <span class="click-hint">👆 Click para ver foto</span>
+                </article>
+              </div>
+            </div>
+
+            <div class="text-center mt-3">
+              <a
+                class="btn btn-gold btn-lg"
+                href="https://wa.me/595983386475?text=Hola%2C%20quiero%20reservar%20un%20servicio%20para%20Caballeros%20en%20Andy%20y%20Viejo"
+                target="_blank"
+                rel="noopener"
+                >Reservar — Caballeros</a
+              >
+            </div>
+          </div>
+        </div>
+        <!-- /tab-content -->
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="galeria" class="py-3 bg-stone border-top border-gold">
+      <div class="container-xl">
+        <h2 class="h3 text-center section-title mb-4">Galería</h2>
+        <div class="carousel-wrapper">
+          <div class="carousel-track"><!-- imágenes por JS --></div>
+        </div>
+      </div>
+      <div class="lightbox" id="lightbox" aria-hidden="true">
+        <img src="" alt="Imagen ampliada" />
+      </div>
+    </section>
+
+    <!-- CONTACTO + DATOS -->
+    <section id="contacto" class="py-5">
+      <div class="container-xl">
+        <h2 class="h3 text-center section-title mb-4">Contacto</h2>
+        <div class="row g-4">
+          <!-- Formulario -->
+          <div class="col-lg-6">
+            <form id="contact-form" class="card rounded-4 shadow p-4 reveal">
+              <div class="mb-3">
+                <label for="name" class="form-label">Nombre</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  class="form-control"
+                  placeholder="Tu nombre"
+                  required
+                />
+              </div>
+
+              <div class="mb-3">
+                <label for="email" class="form-label">Correo Electrónico</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-control"
+                  placeholder="tucorreo@dominio.com"
+                  required
+                />
+              </div>
+
+              <!-- Área -->
+              <div class="mb-3">
+                <label for="area" class="form-label">Área de consulta</label>
+                <select id="area" name="area" class="form-select" required>
+                  <option value="">Selecciona…</option>
+                  <option value="barberia">Barbería</option>
+                  <option value="salon">Salón</option>
+                </select>
+              </div>
+
+              <div class="mb-3">
+                <label for="msg" class="form-label">Mensaje</label>
+                <textarea
+                  id="msg"
+                  name="msg"
+                  rows="4"
+                  class="form-control"
+                  placeholder="¿En qué podemos ayudarte?"
+                  required
+                ></textarea>
+              </div>
+
+              <div class="d-flex gap-2 flex-wrap">
+                <button type="submit" class="btn btn-gold" id="sendBtn">
+                  Enviar
+                </button>
+                <a
+                  class="btn btn-outline-light"
+                  href="https://www.facebook.com/people/Viejo-Barber-y-Andy-Sal%C3%B3n-de-Belleza/100063574359265/?mibextid=ZbWKwL"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Facebook"
+                  ><i class="bi bi-facebook"></i
+                ></a>
+                <a
+                  class="btn btn-outline-light"
+                  href="https://instagram.com/viejoyandy13"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Instagram"
+                  ><i class="bi bi-instagram"></i
+                ></a>
+                <a
+                  class="btn btn-outline-light"
+                  href="https://www.tiktok.com/@viejoyandyunisex?_t=ZS-8ysV3Xsu2cL&_r=1"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="TikTok"
+                  ><i class="bi bi-tiktok"></i
+                ></a>
+              </div>
+            </form>
+          </div>
+
+          <!-- Datos -->
+          <div class="col-lg-6">
+            <div class="p-4 h-100 card rounded-4 reveal">
+              <h3 class="h5 mb-3">Datos</h3>
+              <p class="mb-1">
+                <i class="bi bi-geo-alt me-2 text-gold"></i>
+                <a
+                  href="https://www.google.com/maps?q=-25.38389,-57.4741817&z=17&hl=es"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Capiatá, km 19 — Ex Ruta 1, barrio Virgen de Fátima, Av.
+                  Boquerón (detrás de Biggie), Paraguay
+                </a>
+              </p>
+              <p class="mb-1">
+                <i class="bi bi-telephone me-2 text-gold"></i>
+                <a href="tel:+595983386475">+595 983 386 475</a>
+              </p>
+
+              <div class="mb-3">
+                <p class="mb-1">
+                  <i class="bi bi-clock me-2 text-gold"></i
+                  ><strong>Barbería:</strong> Lun–Sáb 10:00–22:00 · Dom: solo
+                  con agendamiento
+                </p>
+                <p class="mb-0">
+                  <i class="bi bi-clock me-2 text-gold"></i
+                  ><strong>Salón:</strong> Lun–Sáb 08:00–22:00 · Dom: solo con
+                  agendamiento
+                </p>
+              </div>
+
+              <div class="ratio ratio-16x9 rounded-4 overflow-hidden">
+                <iframe
+                  src="https://maps.google.com/maps?ll=-25.38389,-57.4741817&z=17&output=embed&hl=es"
+                  style="border: 0"
+                  loading="lazy"
+                  allowfullscreen
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA STRIP -->
+    <section class="cta-strip py-4 my-5">
+      <div
+        class="container-xl d-flex flex-column align-items-center justify-content-center gap-2 text-center"
+      >
+        <p class="mb-0 fw-medium">
+          Agenda hoy y viví la experiencia Andy y Viejo.
+        </p>
+        <div class="d-flex gap-2 justify-content-center">
+          <a
+            href="https://wa.me/595983386475?text=Hola%2C%20quiero%20reservar"
+            target="_blank"
+            class="btn btn-gold"
+            >WhatsApp</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-4 text-center bg-stone border-top border-gold">
+      <div class="container small">
+        <div class="mb-2">
+          <img src="img/logo.jpeg" alt="Logo Andy y Viejo" height="40" />
+        </div>
+        <p class="mb-1">
+          © <span id="year"></span> Andy y Viejo — Barbería y Salón de Belleza
+        </p>
+        <p class="text-muted mb-2">Hecho con profesionalismo y estilo.</p>
+        <!-- Redes sociales footer -->
+        <div class="d-flex gap-3 justify-content-center">
+          <a
+            class="text-reset"
+            href="https://www.facebook.com/people/Viejo-Barber-y-Andy-Sal%C3%B3n-de-Belleza/100063574359265/?mibextid=ZbWKwL"
+            target="_blank"
+            rel="noopener"
+            aria-label="Facebook"
+            ><i class="bi bi-facebook fs-5"></i
+          ></a>
+          <a
+            class="text-reset"
+            href="https://instagram.com/viejoyandy13"
+            target="_blank"
+            rel="noopener"
+            aria-label="Instagram"
+            ><i class="bi bi-instagram fs-5"></i
+          ></a>
+          <a
+            class="text-reset"
+            href="https://www.tiktok.com/@viejoyandyunisex"
+            target="_blank"
+            rel="noopener"
+            aria-label="TikTok"
+            ><i class="bi bi-tiktok fs-5"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- FOOTER (… tu footer tal cual …) -->
+
+    <!-- Carga de JS (orden estable y todo con defer) -->
+    <script src="./bootstrap-js/bootstrap.bundle.min.js" defer></script>
+    <script src="./script/fotos.js" defer></script>
+    <!-- Si ya no usás modo claro/oscuro, puedes eliminar Theme.js -->
+    <!-- <script src="./script/Theme.js" defer></script> -->
+
+    <script src="./script/whatsapp.js" defer></script>
+
+    <!-- Script principal único (consolidado) -->
+    <script defer>
+      (function () {
+        // ===== Utils =====
+        const $ = (sel, ctx = document) => ctx.querySelector(sel);
+        const $$ = (sel, ctx = document) =>
+          Array.from(ctx.querySelectorAll(sel));
+        const hasBootstrap = () => !!(window.bootstrap && window.bootstrap.Tab);
+
+        // Placeholder inline por si falta alguna imagen
+        const FALLBACK_DATA_URL =
+          'data:image/svg+xml;charset=UTF-8,' +
+          encodeURIComponent(
+            `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800">
+              <rect width="100%" height="100%" fill="#222"/>
+              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle"
+                    font-family="Arial, sans-serif" font-size="36" fill="#bbb">
+                Imagen no disponible
+              </text>
+            </svg>`
+          );
+        window.FALLBACK_DATA_URL = FALLBACK_DATA_URL;
+
+        // Año + reveal
+        function setupYearAndReveal() {
+          const y = $('#year');
+          if (y) y.textContent = new Date().getFullYear();
+
+          if (!('IntersectionObserver' in window)) return;
+          const reduce = window.matchMedia(
+            '(prefers-reduced-motion: reduce)'
+          ).matches;
+          const io = new IntersectionObserver(
+            (entries) => {
+              for (const e of entries) {
+                if (e.isIntersecting) {
+                  e.target.classList.add('show');
+                  io.unobserve(e.target);
+                }
+              }
+            },
+            { threshold: reduce ? 0 : 0.15 }
+          );
+          $$('.reveal').forEach((el) => io.observe(el));
+        }
+
+        // Tabs de Servicios + hash + scroll suave
+        function setupServicesTabs() {
+          if (!hasBootstrap()) return;
+
+          const map = {
+            '#services-damas': '#forWomen',
+            '#services-caballeros': '#forMen',
+          };
+          const target = map[location.hash];
+          if (target) {
+            const trigger = document.querySelector(
+              `[data-bs-target="${target}"]`
+            );
+            if (trigger) new bootstrap.Tab(trigger).show();
+            const sec = $('#services');
+            if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+
+          $$('#servicesTabs [data-bs-toggle="pill"]').forEach((btn) => {
+            btn.addEventListener('shown.bs.tab', (ev) => {
+              const id = ev.target.getAttribute('data-bs-target');
+              history.replaceState(
+                null,
+                '',
+                id === '#forWomen' ? '#services-damas' : '#services-caballeros'
+              );
+            });
+          });
+
+          const goTop = $('#goTop');
+          if (goTop) {
+            goTop.addEventListener('click', (e) => {
+              e.preventDefault();
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+          }
+        }
+
+        // Carrusel + lightbox
+        function setupCarouselAndLightbox() {
+          const track = $('.carousel-track');
+          if (!track || track.dataset.inited === '1') return;
+          track.dataset.inited = '1';
+
+          const imagePath = './img/';
+          const imagePrefixes = ['M', 'H'];
+          const imagesPerGroup = 4; // M1..M4 y H1..H4
+
+          for (const prefix of imagePrefixes) {
+            for (let i = 1; i <= imagesPerGroup; i++) {
+              const w = document.createElement('div');
+              w.className = 'img-wrapper';
+              const img = document.createElement('img');
+              img.src = `${imagePath}${prefix}${i}.jpeg`;
+              img.alt = `Trabajo ${prefix}${i}`;
+              img.onerror = () => w.remove();
+              w.appendChild(img);
+              track.appendChild(w);
+            }
+          }
+
+          const waitImagesLoaded = (container) => {
+            const imgs = $$('.img-wrapper img', container);
+            return Promise.all(
+              imgs.map((img) =>
+                img.complete
+                  ? Promise.resolve()
+                  : new Promise((res) =>
+                      img.addEventListener('load', res, { once: true })
+                    )
+              )
+            );
+          };
+
+          let rafId,
+            pos = 0;
+          const speed = 0.5;
+          let originalWidth = 0;
+
+          const animate = () => {
+            pos += speed;
+            if (pos >= originalWidth) pos -= originalWidth;
+            track.style.transform = `translateX(-${pos}px)`;
+            rafId = requestAnimationFrame(animate);
+          };
+
+          const startMarquee = () => {
+            track.innerHTML += track.innerHTML;
+            const measure = () => (originalWidth = track.scrollWidth / 2);
+            measure();
+            animate();
+
+            const wrapper = $('.carousel-wrapper');
+            if (wrapper) {
+              wrapper.addEventListener('mouseenter', () =>
+                cancelAnimationFrame(rafId)
+              );
+              wrapper.addEventListener(
+                'mouseleave',
+                () => (rafId = requestAnimationFrame(animate))
+              );
+            }
+
+            let rt;
+            window.addEventListener('resize', () => {
+              cancelAnimationFrame(rafId);
+              clearTimeout(rt);
+              rt = setTimeout(() => {
+                const progress = pos / originalWidth || 0;
+                measure();
+                pos = progress * originalWidth;
+                rafId = requestAnimationFrame(animate);
+              }, 100);
+            });
+
+            document.addEventListener('visibilitychange', () => {
+              if (document.hidden) cancelAnimationFrame(rafId);
+              else rafId = requestAnimationFrame(animate);
+            });
+          };
+
+          waitImagesLoaded(track).then(startMarquee);
+
+          // Lightbox + ESC
+          const lightbox = $('#lightbox');
+          const lightboxImg = lightbox ? $('img', lightbox) : null;
+          if (lightbox && lightboxImg) {
+            track.addEventListener('click', (e) => {
+              const img = e.target.closest('img');
+              if (!img) return;
+              lightboxImg.src = img.src;
+              lightbox.style.display = 'flex';
+              lightbox.setAttribute('aria-hidden', 'false');
+            });
+            const close = () => {
+              lightbox.style.display = 'none';
+              lightbox.setAttribute('aria-hidden', 'true');
+              lightboxImg.src = '';
+            };
+            lightbox.addEventListener('click', close);
+            document.addEventListener('keydown', (e) => {
+              if (e.key === 'Escape' && lightbox.style.display === 'flex')
+                close();
+            });
+          }
+        }
+
+        // Init
+        document.addEventListener('DOMContentLoaded', () => {
+          setupYearAndReveal();
+          setupServicesTabs();
+          if (typeof window.setupServicePhotos === 'function')
+            window.setupServicePhotos();
+          setupCarouselAndLightbox();
+        });
+      })();
+    </script>
+  </body>
+</html>

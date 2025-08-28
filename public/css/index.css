@@ -1,0 +1,550 @@
+/* === ANDY & VIEJO — UI DARK =================================================
+   Reemplaza tu CSS anterior por este archivo. Comentarios mínimos por sección.
+   ========================================================================== */
+
+/* 0) Variables y sync con Bootstrap */
+.theme-dark {
+  color-scheme: dark;
+  --bg-0: #0e1216;
+  --bg-1: #13181e;
+  --bg-2: #192129;
+  --ink: #eff4f8;
+  --text-muted-d: #c8d1d8;
+  --border-d: rgba(255, 255, 255, 0.08);
+  --shadow-d: 0 18px 44px rgba(0, 0, 0, 0.55);
+  --accent: #0fbf96;
+  --accent-600: #0aa17f;
+  --gold-glow-1: #f5d978;
+  --gold-glow-2: #d4a017;
+  --gold-glow-3: #b8870b;
+  --bs-body-bg: var(--bg-0);
+  --bs-body-color: var(--ink);
+  --bs-border-color: var(--border-d);
+  --bs-secondary-color: var(--text-muted-d);
+}
+
+/* 1) Base / utilidades */
+.theme-dark,
+.theme-dark body {
+  background: var(--bg-0);
+  color: var(--ink);
+}
+.bg-stone {
+  background-color: var(--bg-1) !important;
+}
+.bg-stone-700 {
+  background-color: var(--bg-2) !important;
+}
+.text-gold {
+  color: var(--gold-glow-2) !important;
+}
+.border-gold {
+  border-color: rgba(212, 160, 23, 0.25) !important;
+}
+.object-fit-cover {
+  object-fit: cover;
+}
+.rounded-4 {
+  border-radius: 1rem !important;
+}
+
+/* 2) Navbar + redes */
+.theme-dark .navbar {
+  background: rgba(19, 24, 30, 0.85) !important;
+  backdrop-filter: blur(8px) saturate(120%);
+  border-bottom: 1px solid var(--border-d);
+  box-shadow: var(--shadow-d);
+}
+.theme-dark .nav-link {
+  color: #e6ecf1 !important;
+}
+.theme-dark .nav-link:hover {
+  color: var(--accent) !important;
+}
+.theme-dark .navbar-toggler-icon {
+  filter: invert(1) opacity(0.85);
+}
+.navbar .social-nav a {
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+}
+.navbar .social-nav i {
+  font-size: 1.25rem;
+}
+.navbar .social-nav a:hover i {
+  filter: drop-shadow(0 0 6px rgba(15, 191, 150, 0.45));
+}
+
+/* 3) Hero + glass card */
+.hero-pro {
+  position: relative;
+  overflow: hidden;
+}
+.theme-dark .hero-pro {
+  background: radial-gradient(
+      70% 100% at 12% -10%,
+      rgba(212, 160, 23, 0.22) 0%,
+      rgba(212, 160, 23, 0) 60%
+    ),
+    radial-gradient(
+      60% 100% at 95% 110%,
+      rgba(15, 191, 150, 0.16) 0%,
+      rgba(15, 191, 150, 0) 60%
+    ),
+    linear-gradient(180deg, #0f1419 0%, #13181e 100%);
+  border-block: 1px solid var(--border-d);
+}
+.hero-pro::after {
+  content: "";
+  position: absolute;
+  inset: -40% -30% 50% -30%;
+  background: radial-gradient(
+    closest-side,
+    rgba(255, 255, 255, 0.08),
+    transparent
+  );
+  transform: rotate(-8deg);
+  pointer-events: none;
+  z-index: 0;
+}
+.hero-pro > .container-xl {
+  position: relative;
+  z-index: 1;
+}
+.logo-hero {
+  height: 210px;
+  width: auto;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+.logo-hero:hover {
+  transform: scale(1.1);
+  opacity: 0.9;
+}
+.theme-dark .hero-pro h1 {
+  color: var(--ink);
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.45);
+}
+.theme-dark .hero-pro .lead,
+.theme-dark .hero-pro .text-muted {
+  color: #dfe6ec !important;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.35);
+  opacity: 1;
+  font-weight: 500;
+  letter-spacing: 0.1px;
+}
+.glass-card {
+  position: relative;
+  isolation: isolate;
+  background: rgba(25, 31, 38, 0.58);
+  border: 1px solid var(--border-d);
+  border-radius: 1.25rem;
+  box-shadow: var(--shadow-d);
+}
+.glass-card::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  background: linear-gradient(
+    135deg,
+    var(--gold-glow-1),
+    var(--gold-glow-2),
+    var(--accent)
+  );
+  opacity: 0.14;
+  filter: blur(8px);
+  z-index: -1;
+}
+
+/* 4) About (ratio imagen) */
+.ratio-about {
+  --bs-aspect-ratio: 56.25%;
+}
+
+/* 5) Servicios (tabs + cards) */
+.services-pills .nav-link {
+  border-radius: 0.8rem;
+  font-weight: 600;
+}
+.services-pills .nav-link.active {
+  background-image: linear-gradient(
+    135deg,
+    var(--gold-glow-1),
+    var(--gold-glow-2) 60%,
+    var(--gold-glow-3)
+  );
+  color: #111;
+  box-shadow: 0 10px 24px rgba(212, 160, 23, 0.35);
+}
+/* alturas iguales */
+.cards-equal > [class*="col"] {
+  display: flex;
+}
+.cards-equal .card-service {
+  height: 100%;
+}
+/* card */
+.card-service {
+  position: relative;
+  background: var(--bg-2);
+  border: 1px solid var(--border-d);
+  border-radius: 1rem;
+  padding: 1.25rem 1.25rem 1.1rem;
+  box-shadow: var(--shadow-d);
+  transition: transform 0.22s ease, box-shadow 0.22s ease,
+    border-color 0.22s ease;
+}
+.card-service::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--gold-glow-2), var(--accent));
+  border-top-left-radius: 1rem;
+  border-top-right-radius: 1rem;
+}
+.card-service:hover {
+  transform: translateY(-4px);
+  border-color: rgba(212, 160, 23, 0.35);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.18);
+}
+.card-service > i {
+  position: absolute;
+  top: 0.45rem;
+  left: 0.6rem;
+  font-size: 0.9rem;
+  opacity: 0.55;
+  background: linear-gradient(135deg, var(--gold-glow-2), var(--accent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.card-service h3 {
+  margin: 0.6rem 0 0.35rem;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  font-size: clamp(1.15rem, 1.2vw + 0.6rem, 1.6rem);
+  line-height: 1.15;
+}
+.card-service p {
+  color: var(--text-muted-d);
+  line-height: 1.45;
+  margin-top: 0.15rem;
+  display: block;
+  overflow: hidden;
+  max-height: calc(1.45em * 2);
+  white-space: normal;
+}
+@supports (-webkit-line-clamp: 2) {
+  .card-service p {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    max-height: none;
+  }
+}
+
+/* 6) CTA strip */
+.cta-strip {
+  background: linear-gradient(
+    90deg,
+    rgba(212, 160, 23, 0.18),
+    rgba(15, 191, 150, 0.18)
+  );
+  border-block: 1px solid var(--border-d);
+}
+
+/* 7) Formulario + Datos */
+#contacto .form-control {
+  background: #0f1419;
+  color: var(--ink);
+  border: 1px solid var(--border-d);
+  border-radius: 0.8rem;
+  padding: 0.95rem 1rem;
+  line-height: 1.4;
+}
+#contacto .form-control::placeholder {
+  color: #9aa6b2;
+  opacity: 0.95;
+}
+#contacto .form-control:focus {
+  outline: 0;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 0.2rem rgba(15, 191, 150, 0.25);
+}
+#contacto textarea.form-control {
+  min-height: 140px;
+  resize: vertical;
+}
+#contacto .card h3 {
+  color: var(--ink);
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.35);
+}
+#contacto .card p {
+  color: #dfe6ec;
+  line-height: 1.55;
+  margin-bottom: 0.5rem;
+}
+#contacto .card i {
+  color: var(--gold-glow-2);
+  filter: drop-shadow(0 1px 0 rgba(0, 0, 0, 0.25));
+}
+/* links texto */
+#contacto .card a:not(.btn) {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px dashed transparent;
+}
+#contacto .card a:not(.btn):hover {
+  color: var(--accent-600);
+  border-bottom-color: var(--accent-600);
+}
+#contacto .btn {
+  border-radius: 0.9rem;
+  padding: 0.7rem 1.2rem;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+#contacto .btn-outline-light {
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  background: transparent;
+}
+#contacto .btn-outline-light:hover {
+  background: var(--accent);
+  color: #0f1419;
+  border-color: var(--accent-600);
+}
+
+/* 7.1) Horarios (etiquetas) */
+.hours-list {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.95rem;
+}
+.hours-list .badge {
+  background: rgba(212, 160, 23, 0.12);
+  color: var(--gold-glow-1);
+  border: 1px solid rgba(212, 160, 23, 0.25);
+  border-radius: 0.6rem;
+  padding: 0.35rem 0.55rem;
+}
+
+/* 8) Footer */
+footer {
+  background: var(--bg-1);
+  border-top: 1px solid var(--border-d);
+}
+footer .social-footer a {
+  color: inherit;
+}
+footer .social-footer a:hover {
+  color: var(--accent);
+}
+
+/* 9) Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+}
+.reveal.show {
+  opacity: 1;
+  transform: none;
+  transition: all 0.6s ease;
+}
+
+/* 10) Botones generales */
+.btn-gold {
+  background: linear-gradient(
+    135deg,
+    var(--gold-glow-1),
+    var(--gold-glow-2) 60%,
+    var(--gold-glow-3)
+  );
+  color: #111;
+  border: none;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  border-radius: 0.9rem;
+  padding: 0.7rem 1.2rem;
+  box-shadow: 0 10px 24px rgba(212, 160, 23, 0.35);
+}
+.btn-gold:hover {
+  filter: brightness(1.06);
+  box-shadow: 0 18px 40px rgba(212, 160, 23, 0.5);
+  transform: translateY(-1px);
+}
+.btn-outline-light {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.btn-outline-light:hover {
+  background: var(--accent);
+  color: #0f1419;
+  border-color: var(--accent-600);
+}
+
+/* 11) Responsive */
+@media (max-width: 575.98px) {
+  .hero-pro {
+    padding-block: 2rem;
+  }
+  .logo-hero {
+    height: 120px;
+  }
+}
+@media (min-width: 1400px) {
+  .hero-pro {
+    padding-block: 3rem;
+  }
+}
+
+/* 12) Galería (carrusel) — sin cortes y con espacio ≤ 0.5cm */
+.carousel-wrapper {
+  overflow: hidden;
+  width: 100%;
+}
+.carousel-track {
+  display: flex;
+  gap: 18px;
+  will-change: transform;
+}
+
+.carousel-track .img-wrapper {
+  flex: 0 0 auto; /* evita “estirones” */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.carousel-track img {
+  height: 180px;
+  width: auto;
+  object-fit: contain; /* no corta cabezas */
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+/* tablet */
+@media (max-width: 991px) {
+  .carousel-track img {
+    height: 150px;
+  }
+}
+/* celular */
+@media (max-width: 767px) {
+  .carousel-track img {
+    height: 120px;
+  }
+}
+
+/* 13) Lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+.lightbox img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+  cursor: zoom-out;
+}
+
+/* 14) Preferencias de movimiento */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* 15) Toggle de tema (botón) */
+.theme-toggle {
+  border-radius: 0.8rem;
+  font-weight: 700;
+}
+
+/* 16) Helper: social blocks (navbar/footer/contacto) */
+.social-inline {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+.social-inline a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.social-inline i {
+  line-height: 1;
+}
+
+.carousel-track picture { display: contents; }
+
+#servicePhotoModal img {
+  max-width: 90%;   /* limita a largura a 90% do modal */
+  max-height: 80vh; /* limita a altura à tela (viewport height) */
+  object-fit: contain;
+  margin: auto;     /* centraliza a imagem */
+  display: block;
+}
+
+/* --- HOTFIX NAVBAR (tamanho/espacamento) --- */
+.navbar {
+  /* garante altura/padding padrão do Bootstrap */
+  --bs-navbar-padding-y: .5rem;
+  --bs-navbar-padding-x: 0;
+  --bs-navbar-brand-font-size: 1.15rem;
+  --bs-navbar-brand-padding-y: .25rem;
+  --bs-navbar-nav-link-padding-x: .75rem;
+}
+
+/* tamanho da logo/imagen na marca */
+.navbar .navbar-brand img {
+  height: 40px;         /* ajuste aqui se quiser maior/menor */
+  width: auto;
+  display: block;
+}
+
+/* alinha texto+logo da marca bonitinho */
+.navbar .navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+/* links do menu: padding e line-height seguros */
+.navbar .nav-link {
+  padding: .5rem .75rem;
+  line-height: 1.2;
+}
+
+/* botão hambúrguer compacto */
+.navbar .navbar-toggler {
+  padding: .25rem .5rem;
+}
+.navbar .navbar-toggler-icon {
+  width: 1.5em;
+  height: 1.5em;
+}
+
+.frase-final {
+  font-size: 1.35rem;      /* un poco más grande que el texto normal */
+  font-weight: 600;        /* resalta pero sin ser tan pesado como un h1 */
+  color: var(--gold-glow-2); /* aprovecha tu dorado ya definido */
+  text-align: center;      /* centrado para dar énfasis */
+  margin-top: 1.5rem;
+  margin-bottom: 0;
+}
+
+.frase-final strong {
+  color: var(--accent);    /* da contraste al “formas parte…” */
+}
+
